@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Brandy Melville – $750 Gift Card</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Inter',sans-serif;
+  background:#f6f3ef;
+  color:#2d2d2d;
+}
+.main-card{
+  max-width:380px;
+  margin:0 auto;
+  min-height:100vh;
+  background:#f6f3ef;
+  padding:18px 16px 28px;
+}
+.top-label{
+  text-align:center;
+  font-size:11px;
+  letter-spacing:4px;
+  color:#9b7b58;
+  margin-top:8px;
+  margin-bottom:24px;
+}
+.brand{
+  text-align:center;
+  font-family:'Times New Roman',serif;
+  font-size:38px;
+  font-weight:700;
+  line-height:1.08;
+  letter-spacing:1px;
+}
+.divider{
+  width:60px;
+  height:2px;
+  background:#a67b4f;
+  margin:18px auto 24px;
+}
+.hero-title{
+  text-align:center;
+  font-family:'Times New Roman',serif;
+  font-size:28px;
+  line-height:1.2;
+  margin-bottom:10px;
+}
+.hero-title em{color:#a67b4f;font-style:italic}
+.hero-sub{
+  text-align:center;
+  color:#777;
+  font-size:14px;
+  line-height:1.6;
+  margin-bottom:28px;
+}
+.section-label{
+  text-align:center;
+  font-size:11px;
+  letter-spacing:4px;
+  color:#9b7b58;
+  margin-bottom:18px;
+}
+.step-card{
+  background:#fff;
+  border:1px solid #e6ddd3;
+  border-radius:16px;
+  padding:18px 16px;
+  display:flex;
+  gap:14px;
+  margin-bottom:12px;
+}
+.step-num{
+  width:38px;
+  height:38px;
+  border:1px solid #ddd1c3;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+  color:#9b7b58;
+  flex-shrink:0;
+}
+.step-content h3{
+  font-size:15px;
+  font-weight:600;
+  margin-bottom:4px;
+}
+.step-content p{
+  font-size:14px;
+  color:#8a8a8a;
+  line-height:1.45;
+}
+.cta-btn{
+  width:100%;
+  border:none;
+  background:#2f2f31;
+  color:#fff;
+  border-radius:12px;
+  padding:18px;
+  font-size:15px;
+  font-weight:600;
+  letter-spacing:3px;
+  margin:20px 0 18px;
+  cursor:pointer;
+}
+.trust-row{
+  display:flex;
+  justify-content:center;
+  gap:26px;
+  margin-bottom:20px;
+}
+.trust-item{
+  text-align:center;
+  font-size:11px;
+  color:#9a9a9a;
+}
+.trust-icon{
+  width:34px;
+  height:34px;
+  border:1px solid #e2d8cb;
+  border-radius:50%;
+  margin:0 auto 6px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.claim-box{
+  background:#fff;
+  border:1px solid #e6ddd3;
+  border-radius:16px;
+  padding:16px;
+  text-align:center;
+  margin-bottom:22px;
+}
+.progress-wrap{
+  display:flex;
+  justify-content:space-between;
+  font-size:12px;
+  color:#9b7b58;
+  margin-bottom:8px;
+}
+.progress{
+  height:4px;
+  background:#e6ddd3;
+  border-radius:10px;
+  overflow:hidden;
+}
+.progress-fill{
+  width:73%;
+  height:100%;
+  background:#a67b4f;
+}
+</style>
+</head>
+<body>
+<div class="main-card">
+  <div class="brand">BRANDY<br>MELVILLE</div>
+  <div class="divider"></div>
+
+  <div class="hero-title">Claim Your $750<br>Brandy Melville <em>Gift Card</em></div>
+  <div class="section-label">HOW IT WORKS</div>
+
+  <div class="step-card">
+    <div class="step-num">1</div>
+    <div class="step-content">
+      <h3>Tap the Button Below</h3>
+      <p>Click “Get My Gift Card” to go to the official offer page.</p>
+    </div>
+  </div>
+
+  <div class="step-card">
+    <div class="step-num">2</div>
+    <div class="step-content">
+      <h3>Enter Your Details</h3>
+      <p>Provide your name and email address to register for the offer.</p>
+    </div>
+  </div>
+
+  <div class="step-card">
+    <div class="step-num">3</div>
+    <div class="step-content">
+      <h3>Complete the Tasks</h3>
+      <p>complete the 4-5 deal offers to qualify.</p>
+    </div>
+  </div>
+
+  <div class="step-card">
+    <div class="step-num">4</div>
+    <div class="step-content">
+      <h3>Receive Your Gift Card</h3>
+      <p>Once verified, your $750 Brandy Melville e-gift card will be sent by email.</p>
+    </div>
+  </div>
+
+  <button class="cta-btn" onclick="redirect()">GET MY GIFT CARD →</button>
+
+
+  <div class="claim-box">
+    <strong></strong>
+  </div>
+
+  <div class="progress-wrap">
+    <span></span>
+    <span></span>
+  </div>
+  <div class="progress"><div class="progress-fill"></div></div>
+</div>
+
+<script>
+function redirect(){
+  window.location.href = "https://trksy.org/aff_c?offer_id=1237&aff_id=17763";
+}
+</script>
+</body>
+</html>
